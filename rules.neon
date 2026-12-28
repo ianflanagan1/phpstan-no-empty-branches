@@ -1,0 +1,5 @@
+services:
+    -
+        class: IanFlanagan\PhpstanRules\NoEmptyBranches\NoEmptyBranchesRule
+        tags:
+            - phpstan.rules.rule
